@@ -59,6 +59,7 @@
     "react-bootstrap": "^1.0.0-beta.16"
   },
   "overrides": {
+    "cross-spawn": "^7.1.1",
     "serialize-javascript": "^7.1.3",
     "postcss": "^8.4.31",
     "braces": "^3.0.3",
